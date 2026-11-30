@@ -8,12 +8,13 @@ body {
     top: 0;
     overflow: hidden;
     background-color: #333;
+    font-family: monospace;
+}
 
-    img {
+.navbar img {
         width: 50px;
         height: 50px;
     }
-}
 
 /* Navbar links */
 .navbar a {
@@ -25,6 +26,20 @@ body {
     text-decoration: none;
 }
 
+.navbar button{
+    float:right;
+    display: flex;
+    text-align: right;
+padding-top: 22px;
+padding-bottom: 22px;
+}
+
+.kopinfo{
+    font-family: monospace;
+    background-color: #007c76;
+    padding :5px;
+}
+
 /* voor de keuzens op het begin scherm */
 .content {
     background-color: #3b6692;
@@ -33,7 +48,7 @@ body {
     align-items: center;
     flex-wrap: wrap;
     padding: 10px;
-
+    font-family: monospace;
     img {
         height: 200px;
         width: 200px;
@@ -45,7 +60,7 @@ body {
 .infostyle {
     background-color: #3b6692;
     padding: 10px;
-
+    font-family: monospace;
     img {
         height: auto;
         width: 300px;
@@ -80,6 +95,7 @@ body {
     position: static;
     overflow: hidden;
     background-color: #094b8e;
+    font-family: monospace;
 }
 
 /* links van de footer */
@@ -94,7 +110,6 @@ body {
 
 /* Formulier max width en opmaak */
 .formulier {
-    max-width: 400px;
     background-color: #3b6692;
     padding-left: 20px;
 }

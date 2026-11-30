@@ -16,9 +16,11 @@
         <!-- dit is de navigatie balk het staat in een andere php file maar is hier gebracht-->
         <?php include "include/header.php"; ?>
 
-        <p>Welkom bij fishhub de plek waar je vis kan halen. </p>
+        <div class="kopinfo">
+            <p>Welkom bij fishhub de plek waar je vis kan halen. </p>
+            <h2>Soorten vis</h2>
+        </div>
 
-        <h2>Soorten vis</h2>
         <!-- de foreach loop is om de producten te laten zien met behulp van de data base -->
         <div class="content">
             <?php foreach ($producten as $product) { ?>

@@ -29,7 +29,7 @@
             <img src="img/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam'] ?>">
             <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
             <p><?php echo $product['omschrijving'] ?> </p>
-            <button onclick="window.location.href='bestel.php'">bestellen </button>
+            <button onclick="window.location.href='bestel.php?id=<?php echo$product['id']; ?>'" >Bestellen</button>
         </div>
 
     <?php } else { ?>

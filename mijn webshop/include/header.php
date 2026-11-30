@@ -4,4 +4,5 @@
             <a href="#home">about</a>
             <a href="#news">News</a>
             <a href="#contact">Contact</a>
+            <button type="button" onclick="history.back(-1)">terug</button>
         </div>
