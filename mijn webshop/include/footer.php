@@ -1,8 +1,11 @@
 <div id="footer">
 
-            <a href="#contact">Contact</a>
-            <a href="#news">News</a>
-            <a href="#privacy">Privacy</a>
-            <a>&copy;<?php echo date("Y"); ?> fih</a>
+    <a href="contact.php">Contact</a>
+    <a href="news.php">News</a>
+    <a href="privacy.php">Privacy</a>
+    <a>&copy;<?php echo date("Y"); ?> fih</a>
 
-        </div>
+</div>
+</body>
+
+</html>
