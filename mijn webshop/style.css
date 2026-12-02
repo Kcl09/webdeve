@@ -69,6 +69,11 @@ body {
     }
 }
 
+video {
+    align-items: center;
+    height: auto;
+    width: 100%;
+}
 /* een border om de vissen heen   */
 .border {
     background-color: #007c76;

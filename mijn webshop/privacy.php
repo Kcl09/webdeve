@@ -7,7 +7,7 @@
        <p>Bij Fish Hub gaan we zorgvuldig om met jouw persoonsgegevens. In deze verklaring leggen we uit welke gegevens we verzamelen, waarom we dat doen en welke rechten je hebt.</p>
         
         <p>1. Wie zijn wij?</p>
-        <p>Fish Hub, gevestigd aan 420dih, fishhub 16, ingeschreven bij de KvK onder nummer fihKvK-nummer. Je kunt ons bereiken via fih.gmail.com of 06 42042042.</p>
+        <p>Fish Hub, gevestigd aan 420fih, fishhub 16, ingeschreven bij de KvK onder nummer fihKvK-nummer. Je kunt ons bereiken via fih.gmail.com of 06 42042042.</p>
         
         <p>2. Welke gegevens verzamelen we?</p>
         <p>Afhankelijk van hoe je onze website gebruikt, verwerken we:</p>
