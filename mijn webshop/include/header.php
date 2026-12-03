@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Fish Place</title>
+        <title>Fishhub</title>
         <link rel="stylesheet" href="style.css">
     </head>
 
@@ -15,5 +15,5 @@
             <a href="about.php">about</a>
             <a href="news.php">News</a>
             <a href="contact.php">Contact</a>
-            <button type="button" onclick="history.back(-1)">terug</button>
+            <button type="button" onclick="history.back(-1)">&#8592;</button>
         </div>
