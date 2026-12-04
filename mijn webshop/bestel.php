@@ -17,7 +17,7 @@ $product = $stmt->fetch();
         <h2>Bestellen: <?php echo $product['naam']; ?></h2>
         <div class="veld">
             <label for="voornaam">voornaam</label>
-            <input type="text" id="voornaam" name="voornaam">
+            <input type="text" id="voornaam" name="voornaam" required>
         </div>
         <div class="veld">
             <label for="achternaam">achternaam</label>
