@@ -12,8 +12,8 @@
         <!-- dit is de navigatie balk -->
         <div class="navbar">
             <p><a href="index.php"> <img href="index.php" src="img/fishlogo.png" alt="logo van een vis"></a></p>
-            <a href="about.php">about</a>
-            <a href="news.php">News</a>
-            <a href="contact.php">Contact</a>
-            <button type="button" onclick="history.back(-1)">&#8592;</button>
+            <a href="about.php"> about </a>
+            <a href="news.php"> News </a>
+            <a href="contact.php"> Contact </a>
+            <button type="button" onclick = "history.back(-1)">&#8592;</button>
         </div>
